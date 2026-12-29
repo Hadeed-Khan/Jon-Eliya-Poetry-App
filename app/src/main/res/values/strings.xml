@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Jon Eliya Poetry</string>
+
+
+    <string-array name="jon_eliya_Ghazals">
+        <item>Select the Ghazal</item>
+        <item>Jon Eliya Ghazal 1</item>
+        <item>Jon Eliya Ghazal 2</item>
+        <item>Jon Eliya Ghazal 3</item>
+        <item>Jon Eliya Ghazal 4</item>
+        <item>Jon Eliya Ghazal 5</item>
+        <item>Jon Eliya Ghazal 6</item>
+        <item>Jon Eliya Ghazal 7</item>
+        <item>Jon Eliya Ghazal 8</item>
+        <item>Jon Eliya Ghazal 9</item>
+        <item>Jon Eliya Ghazal 10</item>
+    </string-array>
+</resources>
